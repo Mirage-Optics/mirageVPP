@@ -1,0 +1,80 @@
+[paths]
+# Paths can be absolute or relative to this config file.
+# Legacy script uses "mesh.vtk" in triangle_random/python; this is the in-repo equivalent mesh.
+mesh = "../../testcases/TVAM/cylinder/rectmask/python/cylinder.vtk"
+output = "../../testcases/TVAM/cylinder/triangle_random/python/results/tvam_energy_triangle_random.vtu"
+
+[output]
+capture_count = 30
+
+[optics]
+solver_type = "FE"
+optical_dt = 0.09166666666666666
+total_exposure_time = 55.0
+
+[material]
+curing_model = "energy_threshold"
+
+[material.common]
+n0 = 1.5
+n1 = 1.55
+alpha0 = 0.00003
+alpha1 = 0.00003
+
+[material.energy_threshold]
+cureE = 0.0033
+gelE = 0.00264
+
+[rays]
+# Modes:
+# - static: one fixed ray file
+# - ordered_folder: iterate files in lexical order
+mode = "ordered_folder"
+
+# mode = "static"
+# static_file = "../../testcases/TVAM/cylinder/triangle_random/rayfiles/cone_500_500_noisy_0.ry"
+
+folder = "../../testcases/TVAM/cylinder/triangle_random/rayfiles"
+pattern = "cone_500_500_noisy_*.ry"
+recursive = false
+
+rotation_axis = [0.0, 0.0, 1.0]
+rotation_angle_deg = 6.0
+start_angle_deg = 0.0
+
+# Optional optical BCs.
+# If omitted, no optical boundary conditions are applied.
+#
+# Radial selector example (around Z axis, r = sqrt(x^2 + y^2)):
+# [[boundary_conditions]]
+# id = 0
+# name = "outer_reflect_radial"
+# selector = "radial" # "radial" or "aabb" (default is "aabb")
+# interaction_type = "REFLECT"
+# rough_surface = false
+# roughness = 0.0
+# refractive_index_real = 1.0
+# refractive_index_imag = 0.0
+# require_all_nodes = true
+# tolerance = 1e-6
+# radius_min = 6.0
+# radius_max = 8.0
+
+# AABB selector example:
+# [[boundary_conditions]]
+# id = 1
+# name = "top_transmit_aabb"
+# selector = "aabb"
+# interaction_type = "TRANSMIT"
+# rough_surface = false
+# roughness = 0.0
+# refractive_index_real = 1.0
+# refractive_index_imag = 0.0
+# require_all_nodes = true
+# tolerance = 1e-6
+# x_min = -100.0
+# x_max = 100.0
+# y_min = -100.0
+# y_max = 100.0
+# z_min = 0.0
+# z_max = 0.0
