@@ -1,0 +1,42 @@
+# Preparation:
+# 1) Generate rays with raygen.toml config:
+#    python programs/raygenerators/projectionImageGen.py --config examples/TVAM/TVAM_paperI/rays/raygen.toml
+# 2) Generate mesh with config.toml config:
+#    cylinderMesh.py --config tvamtest_mesh.toml
+
+# Run:
+#   mirage_TVAM.py --config config.toml
+
+[paths]
+# Paths can be absolute or relative to this config file.
+mesh = "../meshes/mesh_20um.vtk"
+output = "results/tvamcone_lofi.vtu"
+
+[output]
+capture_count = 30
+
+[optics]
+solver_type = "FE"
+optical_dt = 0.09166667
+total_exposure_time = 55
+
+[material]
+curing_model = "energy_threshold"
+
+[material.common]
+n0 = 1.5
+n1 = 1.55
+alpha0 = 0.00003
+alpha1 = 0.00003
+
+[material.energy_threshold]
+cureE = 0.0033
+gelE = 0.00264
+
+[rays]
+mode = "static"
+static_file = "../rays/rays_25rpp.ry"
+
+rotation_axis = [0.0, 0.0, 1.0]
+rotation_angle_deg = 6.0
+start_angle_deg = 0.0

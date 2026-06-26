@@ -67,6 +67,12 @@ Higher-fidelity follow-up (TVAM cone 10um):
 python3 mirage_TVAM.py --config=examples/AdditiveManufacturing/tvamcone_10um.toml
 ```
 
+Low-fidelity test simulation:
+
+```bash
+python3 mirage_TVAM.py --config=examples/cone_lowfidelity/tvamcone_lowfidelity.toml
+```
+
 ## Output Inspection in ParaView
 
 1. Open the generated VTU output referenced by [paths].output in the TOML file.

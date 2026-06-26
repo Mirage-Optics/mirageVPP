@@ -1,6 +1,6 @@
 # Preparation:
 # 1) Generate rays with raygen.toml config:
-#    python programs/raygenerators/projectionImageGen.py --config examples/TVAM/TVAM_paperI/rays/raygen.toml
+#    python programs/raygenerators/projectionImageGen.py --config examples/rays/raygen.toml
 # 2) Generate mesh with config.toml config:
 #    cylinderMesh.py --config tvamtest_mesh.toml
 
@@ -9,7 +9,7 @@
 
 [paths]
 # Paths can be absolute or relative to this config file.
-mesh = "meshes/mesh_20um.vtk"
+mesh = "../meshes/mesh_20um.vtk"
 output = "results/tvamcone_20um.vtu"
 
 [output]
@@ -35,7 +35,7 @@ gelE = 0.00264
 
 [rays]
 mode = "static"
-static_file = "rays/rays.ry"
+static_file = "../rays/rays_250rpp.ry"
 
 rotation_axis = [0.0, 0.0, 1.0]
 rotation_angle_deg = 6.0

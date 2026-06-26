@@ -48,6 +48,12 @@ Suggested next run (higher fidelity):
 python3 mirage_TVAM.py --config=examples/AdditiveManufacturing/tvamcone_10um.toml
 ```
 
+Low-fidelity test simulation:
+
+```bash
+python3 mirage_TVAM.py --config=examples/cone_lowfidelity/tvamcone_lowfidelity.toml
+```
+
 For full setup and run workflows, see [docs/workflow.md](docs/workflow.md).
 
 ## Documentation

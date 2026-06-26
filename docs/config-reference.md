@@ -131,7 +131,7 @@ Optional fields:
 ## Troubleshooting
 
 - Mesh file not found: verify [paths].mesh.
-- Rays file not found or Ray folder not found: verify [paths].rays or [rays].folder.
+- Rays file not found or Ray folder not found: verify [rays].static_file or [rays].folder.
 - No ray files found matching pattern: verify [rays].pattern and recursive.
 - total_exposure_time must be an integer multiple of optical_dt: adjust values.
 - material.energy_threshold is required: ensure [material.energy_threshold] exists.
