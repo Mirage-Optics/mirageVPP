@@ -1,5 +1,7 @@
 <!-- Add TVAM publication here later on -->
 
+<img src="https://marwanaarab.com/assets/images/tvamshowcase.png" alt="VAM cone process summary and striation prediction" width="300" style="max-width: 100%; height: auto;" />
+
 # Mirage VPP
 
 mirageVPP simulates vat photopolymerization (VPP) additive manufacturing processes using the [Mirage Coupled Optics Engine](https://pypi.org/project/mirage-optics-engine/).
