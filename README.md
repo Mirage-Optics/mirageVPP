@@ -54,6 +54,8 @@ Low-fidelity test simulation:
 python3 mirage_TVAM.py --config=examples/cone_lowfidelity/tvamcone_lowfidelity.toml
 ```
 
+_This example should take about 100s to run on an  NVIDIA RTX A1000 Laptop GPU._ 
+
 For full setup and run workflows, see [docs/workflow.md](docs/workflow.md).
 
 ## Documentation

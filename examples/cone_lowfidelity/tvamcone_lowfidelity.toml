@@ -17,8 +17,8 @@ capture_count = 30
 
 [optics]
 solver_type = "FE"
-optical_dt = 0.09166667
-total_exposure_time = 55
+optical_dt = 0.1527778
+total_exposure_time = 16.5
 
 [material]
 curing_model = "energy_threshold"
@@ -30,13 +30,13 @@ alpha0 = 0.00003
 alpha1 = 0.00003
 
 [material.energy_threshold]
-cureE = 0.0033
-gelE = 0.00264
+cureE = 0.001
+gelE = 0.0008
 
 [rays]
 mode = "static"
-static_file = "../rays/rays_25rpp.ry"
+static_file = "../rays/rays_10rpp.ry"
 
 rotation_axis = [0.0, 0.0, 1.0]
-rotation_angle_deg = 6.0
+rotation_angle_deg = 10.0
 start_angle_deg = 0.0
