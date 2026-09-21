@@ -53,26 +53,6 @@ Ray usage modes in TOML:
 - `mode = "static"`: one `.ry` file
 - `mode = "ordered_folder"`: ordered collection of `.ry` files
 
-## Running Examples
-
-Primary example (TVAM cone 40um):
-
-```bash
-python3 mirage_TVAM.py --config=examples/AdditiveManufacturing/tvamcone_40um.toml
-```
-
-Higher-fidelity follow-up (TVAM cone 10um):
-
-```bash
-python3 mirage_TVAM.py --config=examples/AdditiveManufacturing/tvamcone_10um.toml
-```
-
-Low-fidelity test simulation:
-
-```bash
-python3 mirage_TVAM.py --config=examples/cone_lowfidelity/tvamcone_lowfidelity.toml
-```
-
 ## Output Inspection in ParaView
 
 1. Open the generated VTU output referenced by [paths].output in the TOML file.
@@ -80,6 +60,5 @@ python3 mirage_TVAM.py --config=examples/cone_lowfidelity/tvamcone_lowfidelity.t
 3. Use the timeline controls to inspect snapshot evolution.
 
 Notes:
-
 - Snapshot frequency is controlled by [output].capture_count.
 - capture_count = 0 disables intermediate snapshots.

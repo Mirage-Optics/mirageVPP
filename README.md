@@ -32,33 +32,7 @@ The simulation supports evolving and spatially varying optical properties (gradi
 For system requirements check out the [Mirage documentation](https://pypi.org/project/mirage-optics-engine/).
 
 Runtime assumptions:
-
-- Python 3.10+
 - Dependencies in `requirements.txt`
-
-## Quick Start
-
-Minimal run command (TVAM cone 40um):
-
-```bash
-python3 mirage_TVAM.py --config=examples/AdditiveManufacturing/tvamcone_40um.toml
-```
-
-Suggested next run (higher fidelity):
-
-```bash
-python3 mirage_TVAM.py --config=examples/AdditiveManufacturing/tvamcone_10um.toml
-```
-
-Low-fidelity test simulation:
-
-```bash
-python3 mirage_TVAM.py --config=examples/cone_lowfidelity/tvamcone_lowfidelity.toml
-```
-
-_This example should take about 100s to run on an  NVIDIA RTX A1000 Laptop GPU._ 
-
-For full setup and run workflows, see [docs/workflow.md](docs/workflow.md).
 
 ## Documentation
 
