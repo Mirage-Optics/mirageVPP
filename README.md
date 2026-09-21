@@ -39,6 +39,9 @@ Runtime assumptions:
 - Workflow and execution guide: [docs/workflow.md](docs/workflow.md)
 - Full TVAM config reference: [docs/config-reference.md](docs/config-reference.md)
 
+## Examples
+A tutorial on using Mirage TVAM is available in [this repository](https://github.com/m-aarab/mirage-striations-in-tvam-tutorial)
+
 ## Current Release Scope
 
 - Curing model: `energy_threshold` only
