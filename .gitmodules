@@ -1,0 +1,6 @@
+[submodule "DMDprojector-raydiscretizer"]
+	path = DMDprojector-raydiscretizer
+	url = https://github.com/m-aarab/DMDprojector-raydiscretizer
+[submodule "ModularHexMesh"]
+	path = ModularHexMesh
+	url = https://github.com/m-aarab/ModularHexMesh
