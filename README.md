@@ -61,7 +61,7 @@ Process simulation:
     title = "Numerical study of light self-focusing-induced striations in tomographic volumetric additive manufacturing",
     author = "Aarab, Marwan and Moonen, \{Bo H.W.\} and Geers, \{Marc G.D.\} and Remmers, \{Joris J.C.\}",
     year = "2026",
-    doi = "",
+    doi = "10.1016/j.addma.2026.105468",
     volume = "",
     pages = "",
     number = "",
