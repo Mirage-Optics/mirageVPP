@@ -1,3 +1,3 @@
-mirage-optics-engine
+mirage-optics-engine==1.0.3
 numpy
 tomli; python_version < "3.13"
