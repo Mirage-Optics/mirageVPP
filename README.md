@@ -41,7 +41,7 @@ Runtime assumptions:
 - Full TVAM config reference: [docs/config-reference.md](docs/config-reference.md)
 
 ## Examples
-A tutorial on using Mirage TVAM is available in [this repository](https://github.com/m-aarab/mirage-striations-in-tvam-tutorial)
+A tutorial on using Mirage TVAM is available in [this repository](https://github.com/Mirage-Optics/mirage-striations-in-tvam-tutorial)
 
 ## Current Release Scope
 
