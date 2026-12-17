@@ -57,14 +57,14 @@ If you use Mirage VPP in academic work, please provide attribution and cite the 
 Process simulation:
 
 ```bibtex
-@article{aarab_numerical_2026,
+@article{aarab_numerical_2027,
     title = "Numerical study of light self-focusing-induced striations in tomographic volumetric additive manufacturing",
     author = "Aarab, Marwan and Moonen, \{Bo H.W.\} and Geers, \{Marc G.D.\} and Remmers, \{Joris J.C.\}",
-    year = "2026",
     doi = "10.1016/j.addma.2026.105468",
-    volume = "",
-    pages = "",
-    number = "",
+    volume = {133},
+    pages = {105468},
+    year = {2027},
+    issn = {2214-8604},
     journal = "Additive Manufacturing",
     publisher = "Elsevier",
 }
