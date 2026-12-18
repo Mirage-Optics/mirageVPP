@@ -1,6 +1,6 @@
 <!-- Add TVAM publication here later on -->
 
-<img src="docs/img/benchy_striations.gif" alt="Simulated TVAM print of a 3DBenchy: projection image, rotating vial with the cured part, and a central cross-section showing the refractive index rising where resin cures and light focusing behind higher-index regions, which leaves striations" width="300" style="max-width: 100%; height: auto;" />
+<img src="docs/img/benchy_striations.gif" alt="Simulated TVAM print of a 3DBenchy: projection image, rotating vial with the cured part, and a central cross-section showing the refractive index rising where resin cures and light focusing behind higher-index regions, which leaves striations" width="600" style="max-width: 100%; height: auto;" />
 
 # Mirage VPP
 
