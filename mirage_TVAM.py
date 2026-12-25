@@ -72,7 +72,7 @@ def run_simulation(config_path: Path) -> None:
 	curing.write_snapshot()
 	collection_writer.record_snapshot(simulation_time)
 
-	while simulation_time + 1e-12 < cfg.common.optics.total_exposure_time:
+	while step_index < optical_steps:
 		step_start_time = time_module.time()
 
 		# load rays
